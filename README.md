@@ -7,6 +7,7 @@ This repository represents my continuous learning path in computer programming a
 ## Repository Structure
 
 Programming-Practice/
+│
 ├── Python/
 │   ├── Basics/
 │   ├── Conditionals/
@@ -16,12 +17,15 @@ Programming-Practice/
 │   ├── File-Handling/
 │   ├── OOP/
 │   └── Practice-Exercises/
+│
 ├── Web-Development/
 │   ├── HTML/
 │   ├── CSS/
 │   └── JavaScript/
+│
 ├── Other/
 │   └── Generated-Artifacts/
+│
 └── README.md
 
 ## What I Learned
