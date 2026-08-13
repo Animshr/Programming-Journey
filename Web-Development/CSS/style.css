@@ -1,0 +1,188 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #eaeaea;
+    line-height: 1.6;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #00f5d4, #00bbf9, #fee440);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== CARD ===== */
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* ===== GRID ===== */
+.grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.grid .card {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* ===== CARD HEADING ===== */
+.card h2 {
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+/* ===== TEXT ===== */
+p {
+    color: #dcdcdc;
+}
+
+/* ===== LISTS ===== */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    padding: 6px;
+    transition: 0.3s;
+}
+
+li:hover {
+    color: #00f5d4;
+    transform: translateX(8px);
+}
+
+/* ===== IMAGE ===== */
+img {
+    width: 100%;
+    border-radius: 12px;
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #00f5d4;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffd166;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+th {
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    color: white;
+}
+
+td, th {
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,0.15);
+    color: #fff;
+    text-align: left;
+}
+
+/* ===== INPUTS ===== */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+input::placeholder {
+    color: #bbb;
+}
+
+/* ===== RADIO ===== */
+.radio {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #00f5d4, #00bbf9);
+    border: none;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 245, 212, 0.5);
+}
+
+/* ===== ICON IMAGES ===== */
+a img {
+    width: 34px;
+    height: 34px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+a img:hover {
+    transform: rotate(10deg) scale(1.1);
+}
